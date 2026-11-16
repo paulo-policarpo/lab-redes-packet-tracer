@@ -1,0 +1,21 @@
+Router1#show ip protocols
+Routing Protocol is "rip"
+Sending updates every 30 seconds, next due in 28 seconds
+Invalid after 180 seconds, hold down 180, flushed after 240
+Outgoing update filter list for all interfaces is not set
+Incoming update filter list for all interfaces is not set
+Redistributing: rip
+Default version control: send version 1, receive any version
+  Interface             Send  Recv  Triggered RIP  Key-chain
+  FastEthernet0/0       1     2 1
+  Serial2/0             1     2 1
+Automatic network summarization is in effect
+Maximum path: 4
+Routing for Networks:
+        192.168.80.0
+        192.168.254.0
+Passive Interface(s):
+Routing Information Sources:
+        Gateway         Distance      Last Update
+        192.168.254.2        120      00:00:10
+Distance: (default is 120)

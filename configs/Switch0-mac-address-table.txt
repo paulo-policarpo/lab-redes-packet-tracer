@@ -1,0 +1,8 @@
+Switch0#show mac address-table
+          Mac Address Table
+-------------------------------------------
+
+Vlan    Mac Address       Type        Ports
+----    -----------       --------    -----
+
+   1    00d0.970b.4162    DYNAMIC     Fa0/24
