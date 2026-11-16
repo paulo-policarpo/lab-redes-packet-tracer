@@ -2,8 +2,6 @@
 
 Primeiro laboratório de redes no Cisco Packet Tracer: duas redes locais conectadas por um link serial entre roteadores, com serviços de **DHCP**, **DNS** e **HTTP**.
 
-> 🚧 **Em andamento:** ainda faltam o arquivo `topologia/lab.pkt`, o print do `nslookup` e o passo a passo detalhado (`docs/passo-a-passo.md`). Veja `docs/coleta-de-dados.md`.
-
 ## 🎯 Objetivo
 
 Montar e configurar uma topologia com duas LANs, validando:
