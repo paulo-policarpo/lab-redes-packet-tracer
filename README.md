@@ -85,7 +85,7 @@ Tabelas completas em [`docs/enderecamento.md`](docs/enderecamento.md).
 ├── README.md
 ├── topologia/
 │   ├── topologia.png
-│   └── lab.pkt
+│   └── topologia-lab.pkt
 ├── configs/            # show running-config de cada equipamento
 ├── docs/
 │   ├── enderecamento.md
@@ -97,7 +97,7 @@ Tabelas completas em [`docs/enderecamento.md`](docs/enderecamento.md).
 
 ## ▶️ Como reproduzir
 
-1. Abra `topologia/lab.pkt` no Cisco Packet Tracer.
+1. Abra `topologia/topologia-lab.pkt` no Cisco Packet Tracer.
 2. Consulte [`docs/enderecamento.md`](docs/enderecamento.md).
 3. Siga o [`docs/passo-a-passo.md`](docs/passo-a-passo.md).
 4. Rode os testes de [`docs/testes.md`](docs/testes.md).
